@@ -1,0 +1,53 @@
+version: 1
+platform: kalshi
+strategy_name: "NYC Pre-Close Drift"
+strategy: custom
+market:
+  series_ticker: KXHIGHNY
+risk:
+  max_position: 15
+  price_floor: 0.20
+  price_ceiling: 0.85
+  max_loss: 12.0
+loop:
+  interval: 60
+rules:
+  - name: late_day_entry
+    when:
+      all:
+        - field: time_to_expiry
+          op: "<"
+          value: "10h"
+        - field: price
+          op: ">"
+          value: 0.30
+        - field: price
+          op: "<"
+          value: 0.75
+    action: buy_yes
+    size: 5
+  - name: profit_exit
+    when:
+      any:
+        - field: price
+          op: ">"
+          value: 0.80
+        - field: unrealized_pnl
+          op: ">"
+          value: 3.0
+    action: sell_all
+  - name: stop_loss
+    when:
+      all:
+        - field: unrealized_pnl
+          op: "<"
+          value: -5.0
+    action: sell_all
+  - name: blackout_exit
+    when:
+      all:
+        - field: time_to_expiry
+          op: "<"
+          value: "45m"
+    action: sell_all
+

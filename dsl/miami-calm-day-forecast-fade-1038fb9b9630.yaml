@@ -1,0 +1,62 @@
+version: 1
+platform: kalshi
+strategy_name: "Miami Calm-Day Forecast Fade"
+strategy: custom
+market:
+  series_ticker: KXHIGHMIA
+risk:
+  max_position: 15
+  price_floor: 0.05
+  price_ceiling: 0.45
+  max_loss: 10.0
+loop:
+  interval: 60
+edge:
+  mia:
+    provider: nws
+    station: KMIA
+    fields: [forecast_high_f, precip_prob, alert_active]
+    refresh: 300s
+rules:
+  - name: fade_cheap_calm_day
+    when:
+      all:
+        - field: price
+          op: ">"
+          value: 0.10
+        - field: price
+          op: "<"
+          value: 0.25
+        - field: edge.mia.alert_active
+          op: "=="
+          value: 0
+        - field: edge.mia.precip_prob
+          op: "<"
+          value: 0.5
+    action: buy_yes
+    size: 5
+  - name: exit_profit
+    when:
+      any:
+        - field: price
+          op: ">"
+          value: 0.35
+        - field: unrealized_pnl
+          op: ">"
+          value: 3.0
+    action: sell_all
+  - name: stop_loss
+    when:
+      all:
+        - field: unrealized_pnl
+          op: "<"
+          value: -5.0
+    action: sell_all
+  - name: late_exit
+    when:
+      all:
+        - field: time_to_expiry
+          op: "<"
+          value: "30m"
+    action: sell_all
+

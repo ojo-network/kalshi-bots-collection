@@ -1,0 +1,107 @@
+version: 1
+platform: kalshi
+strategy: custom
+market:
+  series_ticker: "KXBTC15M"
+risk:
+  max_position: 3
+  price_floor: 0.30
+  price_ceiling: 0.70
+loop:
+  interval: 10
+
+edge:
+  btc:
+    provider: coinbase
+    symbol: BTC-USD
+    fields: [price, velocity_1m, ema_12_1m, sma_20_1m]
+    refresh: 5s
+
+rules:
+  - name: entry_yes_momentum
+    when:
+      all:
+        - field: edge.btc.ema_12_1m
+          op: ">"
+          value_field: edge.btc.sma_20_1m
+        - field: edge.btc.velocity_1m
+          op: ">"
+          value: 1.0
+        - field: price
+          op: "<="
+          value: 0.60
+        - field: spread
+          op: "<"
+          value: 0.02
+        - field: position_size
+          op: "=="
+          value: 0
+    action: buy_yes
+    size: 3
+
+  - name: entry_no_momentum
+    when:
+      all:
+        - field: edge.btc.ema_12_1m
+          op: "<"
+          value_field: edge.btc.sma_20_1m
+        - field: edge.btc.velocity_1m
+          op: "<"
+          value: -1.0
+        - field: price
+          op: ">="
+          value: 0.40
+        - field: spread
+          op: "<"
+          value: 0.02
+        - field: position_size
+          op: "=="
+          value: 0
+    action: buy_no
+    size: 3
+
+  - name: exit_take_profit
+    when:
+      all:
+        - field: unrealized_pnl
+          op: ">="
+          value: 1.5
+    action: sell_all
+
+  - name: exit_momentum_died
+    when:
+      all:
+        - field: edge.btc.velocity_1m
+          op: "<"
+          value: -0.5
+        - field: unrealized_pnl
+          op: "<"
+          value: 0.5
+    action: sell_all
+
+  - name: exit_no_momentum_died
+    when:
+      all:
+        - field: edge.btc.velocity_1m
+          op: ">"
+          value: 0.5
+        - field: unrealized_pnl
+          op: "<"
+          value: 0.5
+    action: sell_all
+
+  - name: exit_time_decay
+    when:
+      all:
+        - field: time_to_expiry
+          op: "<="
+          value: "4m"
+    action: sell_all
+
+  - name: stop_loss
+    when:
+      all:
+        - field: unrealized_pnl
+          op: "<="
+          value: -1.5
+    action: sell_all

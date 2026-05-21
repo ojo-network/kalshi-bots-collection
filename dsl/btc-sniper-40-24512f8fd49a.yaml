@@ -1,0 +1,90 @@
+version: 1
+platform: kalshi
+strategy: custom
+strategy_name: "BTC Sniper 40"
+market:
+  series_ticker: "KXBTC15M"
+risk:
+  max_position: 40
+  price_floor: 0.05
+  price_ceiling: 0.95
+loop:
+  interval: 10
+edge:
+  btc:
+    provider: coinbase
+    symbol: BTC-USD
+    fields: [velocity_1m, change_5m]
+    refresh: 5s
+rules:
+  - name: buy_entry
+    when:
+      all:
+        - field: edge.btc.velocity_1m
+          op: ">"
+          value: 0.10
+        - field: edge.btc.change_5m
+          op: ">"
+          value: 0.005
+        - field: price
+          op: ">"
+          value: 0.15
+        - field: price
+          op: "<"
+          value: 0.50
+        - field: spread
+          op: "<"
+          value: 0.03
+        - field: position_size
+          op: "=="
+          value: 0
+        - field: time_to_expiry
+          op: ">"
+          value: "6m"
+    action: buy_yes
+    size: 40
+
+  - name: exit_profit
+    when:
+      all:
+        - field: position_size
+          op: ">"
+          value: 0
+        - field: unrealized_pnl
+          op: ">"
+          value: 10.0
+    action: sell_all
+
+  - name: stop_loss
+    when:
+      all:
+        - field: position_size
+          op: ">"
+          value: 0
+        - field: unrealized_pnl
+          op: "<"
+          value: -4.0
+    action: sell_all
+
+  - name: exit_on_velocity_collapse
+    when:
+      all:
+        - field: position_size
+          op: ">"
+          value: 0
+        - field: edge.btc.velocity_1m
+          op: "<"
+          value: -0.05
+    action: sell_all
+
+  - name: time_stop
+    when:
+      all:
+        - field: position_size
+          op: ">"
+          value: 0
+        - field: time_to_expiry
+          op: "<"
+          value: "2m"
+    action: sell_all
+

@@ -1,0 +1,77 @@
+version: 1
+platform: kalshi
+strategy: custom
+market:
+  series_ticker: "KXBTC15M"
+risk:
+  max_position: 20
+  price_floor: 0.05
+  price_ceiling: 0.95
+  max_loss: 10.0
+loop:
+  interval: 60
+
+edge:
+  nyc:
+    provider: nws
+    station: KLGA
+    fields:
+      - temp_delta_from_forecast_high_f
+      - current_temp_f
+      - humidity
+      - dew_point_f
+      - wind_speed_mph
+    refresh: 60s
+
+rules:
+  - name: heat_spike_entry
+    when:
+      all:
+        - field: edge.nyc.temp_delta_from_forecast_high_f
+          op: ">="
+          value: 1
+        - field: price
+          op: "<"
+          value: 0.75
+        - field: spread
+          op: "<"
+          value: 0.05
+    action: buy_yes
+    size: 8
+
+  - name: humidity_drop_entry
+    when:
+      all:
+        - field: edge.nyc.humidity
+          op: "<"
+          value: 0.40
+        - field: edge.nyc.wind_speed_mph
+          op: ">"
+          value: 10
+        - field: price
+          op: "<"
+          value: 0.75
+        - field: spread
+          op: "<"
+          value: 0.05
+    action: buy_yes
+    size: 8
+
+  - name: profit_exit
+    when:
+      any:
+        - field: unrealized_pnl
+          op: ">"
+          value: 4.0
+        - field: price
+          op: ">"
+          value: 0.90
+    action: sell_all
+
+  - name: stop_loss
+    when:
+      all:
+        - field: unrealized_pnl
+          op: "<"
+          value: -6.0
+    action: sell_all

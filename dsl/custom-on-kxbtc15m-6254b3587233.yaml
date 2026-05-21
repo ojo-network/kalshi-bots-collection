@@ -1,0 +1,94 @@
+version: 1
+platform: kalshi
+strategy: custom
+market:
+  series_ticker: "KXBTC15M"
+risk:
+  max_position: 10
+  price_floor: 0.10
+  price_ceiling: 0.90
+  max_loss: 5.0
+loop:
+  interval: 10
+edge:
+  btc:
+    provider: coinbase
+    symbol: BTC-USD
+    fields:
+      - change_5m
+    refresh: 5s
+rules:
+  - name: buy_yes_on_up_momentum
+    when:
+      all:
+        - field: edge.btc.change_5m
+          op: ">"
+          value: 0.15
+        - field: price
+          op: "<"
+          value: 0.60
+        - field: time_to_expiry
+          op: ">"
+          value: "4m"
+        - field: position_size
+          op: "=="
+          value: 0
+    action: buy_yes
+    size: 5
+
+  - name: buy_no_on_down_momentum
+    when:
+      all:
+        - field: edge.btc.change_5m
+          op: "<"
+          value: -0.15
+        - field: price
+          op: ">"
+          value: 0.40
+        - field: time_to_expiry
+          op: ">"
+          value: "4m"
+        - field: position_size
+          op: "=="
+          value: 0
+    action: buy_no
+    size: 5
+
+  - name: take_profit_yes
+    when:
+      all:
+        - field: price
+          op: ">"
+          value: 0.75
+        - field: position_size
+          op: ">"
+          value: 0
+    action: sell_all
+
+  - name: take_profit_no
+    when:
+      all:
+        - field: price
+          op: "<"
+          value: 0.25
+        - field: position_size
+          op: ">"
+          value: 0
+    action: sell_all
+
+  - name: time_stop
+    when:
+      all:
+        - field: time_to_expiry
+          op: "<"
+          value: "3m"
+    action: sell_all
+
+  - name: stop_loss
+    when:
+      all:
+        - field: unrealized_pnl
+          op: "<"
+          value: -5.0
+    action: sell_all
+

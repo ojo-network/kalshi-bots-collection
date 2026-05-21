@@ -1,0 +1,19 @@
+version: 1
+platform: kalshi
+strategy_name: "UFC Conservative Market Making"
+strategy: spread_capture
+market:
+  series_ticker: KXUFCMOV
+risk:
+  max_position: 12
+  price_floor: 0.20
+  price_ceiling: 0.80
+  max_loss: 10.0
+loop:
+  interval: 60
+params:
+  spread_floor: 0.08
+  order_count: 2
+  post_only: true
+  refresh_on_fill: true
+

@@ -1,0 +1,62 @@
+version: 1
+platform: kalshi
+strategy: custom
+strategy_name: "Tennis Fav Dip"
+market:
+  series_ticker: "KXATPMATCH"
+risk:
+  max_position: 5
+  price_floor: 0.45
+  price_ceiling: 0.85
+  max_loss: 12.0
+loop:
+  interval: 30
+rules:
+  - name: favorite_entry
+    when:
+      all:
+        - field: position_size
+          op: "=="
+          value: 0
+        - field: price
+          op: ">"
+          value: 0.55
+        - field: price
+          op: "<"
+          value: 0.80
+        - field: spread
+          op: "<"
+          value: 0.04
+        - field: volume
+          op: ">"
+          value: 500
+        - field: time_to_expiry
+          op: ">"
+          value: "3h"
+    action: buy_yes
+    size: 5
+
+  - name: take_profit
+    when:
+      all:
+        - field: unrealized_pnl
+          op: ">"
+          value: 1.5
+    action: sell_all
+
+  - name: stop_loss
+    when:
+      all:
+        - field: unrealized_pnl
+          op: "<"
+          value: -3.0
+    action: sell_all
+
+  - name: expire_near_close
+    when:
+      all:
+        - field: time_to_expiry
+          op: "<"
+          value: "1h"
+    action: sell_all
+

@@ -1,0 +1,372 @@
+{
+  "equity_curve": [
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-28T13:36:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-28T13:37:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-28T13:38:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-28T14:04:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-28T14:29:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-28T14:55:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-28T15:22:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-28T15:27:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-28T15:47:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-28T16:12:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-28T16:39:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-28T17:05:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-28T17:30:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-28T17:56:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-28T18:24:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-28T18:26:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-28T18:52:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-28T19:18:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-28T19:19:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-28T19:44:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-28T20:10:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-28T20:36:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-28T21:01:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-28T21:26:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-28T21:53:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-28T22:19:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-28T22:44:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-28T23:11:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-28T23:39:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-29T00:06:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-29T00:33:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-29T00:59:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-29T01:25:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-29T01:50:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-29T02:16:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-29T02:43:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-29T03:08:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-29T03:34:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-29T04:01:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-29T04:26:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-29T04:51:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-29T05:19:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-29T05:46:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-29T06:12:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-29T06:38:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-29T07:03:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-29T07:29:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-29T07:57:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-29T07:58:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-29T08:24:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-29T08:52:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-29T09:16:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-29T09:41:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-29T10:08:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-29T10:33:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-29T11:00:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-29T11:27:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-29T11:54:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-29T12:20:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-29T12:48:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-29T12:49:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-29T13:14:00Z"
+    }
+  ],
+  "meta": {
+    "candle_interval_seconds": 60,
+    "data_granularity": "kalshi_1m_ohlc_top_of_book",
+    "data_quality": {
+      "candidate_markets": 1,
+      "candles_loaded": 62,
+      "events_simulated": 1,
+      "two_sided_candles": 62
+    },
+    "data_source": "kalshi_api",
+    "execution_model": "next_bar_top_of_book_return_metrics_live_resolver_unannualized_sharpe_v4",
+    "fee_model_version": "kalshi_2026_02_05_with_cent_alignment_v1",
+    "period_days": 1,
+    "platform": "kalshi",
+    "requested_end_time": "2026-04-29T13:35:00Z",
+    "requested_start_time": "2026-04-28T13:35:00Z",
+    "resolved_markets": [
+      {
+        "close_time": "2026-12-09T18:55:00Z",
+        "ticker": "KXFED-26DEC-T2.75"
+      }
+    ],
+    "selector": "ticker",
+    "settlement_model_version": "settlement_aware_binary_payout_v2",
+    "slippage_model_version": "top_of_book_bid_ask_v1",
+    "validation_scheme": "single_window_in_sample"
+  },
+  "response_meta": {
+    "equity_curve_downsampled": false,
+    "equity_curve_points_original": 62,
+    "equity_curve_points_returned": 62,
+    "trades_dropped": false,
+    "trades_original_count": 0
+  },
+  "summary": {
+    "capital_used": 0,
+    "end_time": "2026-04-29T13:14:00Z",
+    "fill_ratio": 0,
+    "gross_pnl": 0,
+    "losing_trades": 0,
+    "maker_fill_rate": 0,
+    "markets_simulated": 1,
+    "max_drawdown": 0,
+    "max_exposure": 0,
+    "net_pnl": 0,
+    "percent_max_drawdown": 0,
+    "return_on_max_exposure": 0,
+    "roi_pct": 0,
+    "sharpe_ratio": 0,
+    "start_time": "2026-04-28T13:36:00Z",
+    "starting_capital": 10,
+    "total_fees": 0,
+    "total_pnl": 0,
+    "total_slippage": 0,
+    "total_trades": 0,
+    "win_rate": 0,
+    "winning_trades": 0
+  }
+}

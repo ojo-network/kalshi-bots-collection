@@ -1,0 +1,19 @@
+version: 1
+platform: kalshi
+strategy_name: "Miami Wide-Spread Market Making"
+strategy: spread_capture
+market:
+  series_ticker: KXHIGHMIA
+risk:
+  max_position: 20
+  price_floor: 0.15
+  price_ceiling: 0.85
+  max_loss: 12.0
+loop:
+  interval: 60
+params:
+  spread_floor: 0.04
+  order_count: 3
+  post_only: true
+  refresh_on_fill: true
+

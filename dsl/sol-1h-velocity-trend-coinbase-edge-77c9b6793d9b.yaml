@@ -1,0 +1,65 @@
+version: 1
+platform: kalshi
+strategy_name: "SOL 1h Velocity Trend (Coinbase Edge)"
+strategy: custom
+market:
+  series_ticker: KXSOLE
+risk:
+  max_position: 8
+  price_floor: 0.20
+  price_ceiling: 0.65
+  max_loss: 6.0
+loop:
+  interval: 60
+edge:
+  sol:
+    provider: coinbase
+    symbol: SOL-USD
+    fields: [price, vwap_1h, change_5m, change_15m]
+    refresh: 20s
+rules:
+  - name: trend_long
+    when:
+      all:
+        - field: edge.sol.price
+          op: ">"
+          value_field: edge.sol.vwap_1h
+        - field: edge.sol.change_5m
+          op: ">"
+          value: 0.006
+        - field: edge.sol.change_15m
+          op: ">"
+          value: 0.010
+        - field: price
+          op: ">"
+          value: 0.32
+        - field: price
+          op: "<"
+          value: 0.55
+    action: buy_yes
+    size: 3
+  - name: profit_exit
+    when:
+      any:
+        - field: unrealized_pnl
+          op: ">"
+          value: 1.5
+        - field: price
+          op: ">"
+          value: 0.78
+    action: sell_all
+  - name: stop_loss
+    when:
+      all:
+        - field: unrealized_pnl
+          op: "<"
+          value: -2.5
+    action: sell_all
+  - name: time_exit
+    when:
+      all:
+        - field: time_to_expiry
+          op: "<"
+          value: "10m"
+    action: sell_all
+

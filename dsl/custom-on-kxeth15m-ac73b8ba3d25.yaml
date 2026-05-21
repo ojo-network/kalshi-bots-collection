@@ -1,0 +1,71 @@
+version: 1
+platform: kalshi
+strategy: custom
+
+market:
+  series_ticker: "KXETH15M"
+
+edge:
+  eth:
+    provider: coinbase
+    symbol: ETH-USD
+    fields: [price, ema_12_1m, sma_20_1m, vwap_1h]
+    refresh: 10s
+
+risk:
+  max_position: 15
+  price_floor: 0.05
+  price_ceiling: 0.95
+
+loop:
+  interval: 10
+
+rules:
+  - name: momentum_up_entry
+    when:
+      all:
+        - field: edge.eth.ema_12_1m
+          op: ">"
+          value_field: edge.eth.sma_20_1m
+        - field: price
+          op: "<"
+          value: 0.85
+    action: buy_yes
+    size: 5
+
+  - name: momentum_down_entry
+    when:
+      all:
+        - field: edge.eth.ema_12_1m
+          op: "<"
+          value_field: edge.eth.sma_20_1m
+        - field: price
+          op: ">"
+          value: 0.15
+    action: buy_no
+    size: 5
+
+  - name: exit_near_expiry
+    when:
+      all:
+        - field: time_to_expiry
+          op: "<"
+          value: "2m"
+    action: sell_all
+
+  - name: take_profit
+    when:
+      all:
+        - field: unrealized_pnl
+          op: ">"
+          value: 5.0
+    action: sell_all
+
+  - name: stop_loss
+    when:
+      all:
+        - field: unrealized_pnl
+          op: "<"
+          value: -8.0
+    action: sell_all
+

@@ -1,0 +1,125 @@
+version: 1
+platform: kalshi
+strategy: custom
+
+market:
+  series_ticker: KXBTC15M
+
+risk:
+  max_position: 6
+  price_floor: 0.20
+  price_ceiling: 0.80
+  max_loss: 4.0
+
+loop:
+  interval: 10
+
+edge:
+  btc:
+    provider: coinbase
+    symbol: BTC-USD
+    fields: [price, change_5m, sma_20_1m]
+    refresh: 10s
+
+rules:
+
+  # --- BUY YES (slight dip in flat market) ---
+  - name: small_dip_yes
+    when:
+      all:
+        - field: edge.btc.change_5m
+          op: ">"
+          value: -0.002
+        - field: edge.btc.change_5m
+          op: "<"
+          value: 0.002
+        - field: price
+          op: "<"
+          value: 0.45
+        - field: spread
+          op: "<"
+          value: 0.03
+        - field: position_size
+          op: "=="
+          value: 0
+    action: buy_yes
+    size: 2
+
+  # --- BUY NO (slight pop in flat market) ---
+  - name: small_pop_no
+    when:
+      all:
+        - field: edge.btc.change_5m
+          op: ">"
+          value: -0.002
+        - field: edge.btc.change_5m
+          op: "<"
+          value: 0.002
+        - field: price
+          op: ">"
+          value: 0.55
+        - field: spread
+          op: "<"
+          value: 0.03
+        - field: position_size
+          op: "=="
+          value: 0
+    action: buy_no
+    size: 2
+
+  # --- QUICK PROFIT ---
+  - name: take_profit
+    when:
+      all:
+        - field: position_size
+          op: ">"
+          value: 0
+        - field: unrealized_pnl
+          op: ">"
+          value: 1.0
+    action: sell_all
+
+  # --- EXIT IF BREAKOUT STARTS ---
+  - name: exit_if_trending_up
+    when:
+      all:
+        - field: position_size
+          op: ">"
+          value: 0
+        - field: edge.btc.change_5m
+          op: ">"
+          value: 0.004
+    action: sell_all
+
+  - name: exit_if_trending_down
+    when:
+      all:
+        - field: position_size
+          op: ">"
+          value: 0
+        - field: edge.btc.change_5m
+          op: "<"
+          value: -0.004
+    action: sell_all
+
+  # --- HARD STOP ---
+  - name: stop_loss
+    when:
+      all:
+        - field: unrealized_pnl
+          op: "<"
+          value: -3.0
+    action: sell_all
+
+  # --- EXIT BEFORE EXPIRY ---
+  - name: exit_near_close
+    when:
+      all:
+        - field: time_to_expiry
+          op: "<"
+          value: "45s"
+        - field: position_size
+          op: ">"
+          value: 0
+    action: sell_all
+

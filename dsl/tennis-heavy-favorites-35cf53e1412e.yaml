@@ -1,0 +1,57 @@
+version: 1
+platform: kalshi
+strategy: custom
+strategy_name: "Tennis Heavy Favorites"
+market:
+  series_ticker: "KXWTAMATCH"
+risk:
+  max_position: 7
+  price_floor: 0.75
+  price_ceiling: 0.99
+  max_loss: 7.00
+loop:
+  interval: 10
+rules:
+  - name: closing_time_entry
+    when:
+      all:
+        - field: position_size
+          op: "<"
+          value: 7
+        - field: price
+          op: ">="
+          value: 0.97
+        - field: price
+          op: "<="
+          value: 0.99
+        - field: spread
+          op: "<"
+          value: 0.02
+    action: buy_yes
+    size: 1
+
+  - name: heavy_fav_entry
+    when:
+      all:
+        - field: position_size
+          op: "<"
+          value: 7
+        - field: price
+          op: ">="
+          value: 0.75
+        - field: price
+          op: "<"
+          value: 0.97
+        - field: spread
+          op: "<"
+          value: 0.03
+    action: buy_yes
+    size: 1
+
+  - name: stop_loss
+    when:
+      all:
+        - field: price
+          op: "<"
+          value: 0.49
+    action: sell_all

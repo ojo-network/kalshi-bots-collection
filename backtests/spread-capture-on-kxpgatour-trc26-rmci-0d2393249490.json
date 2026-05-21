@@ -1,0 +1,1401 @@
+{
+  "equity_curve": [
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-12T17:14:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-12T17:17:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-12T17:19:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-12T17:20:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-12T17:21:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-12T17:22:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-12T17:23:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-12T17:24:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-12T17:25:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-12T17:26:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-12T17:27:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-12T17:28:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-12T17:29:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-12T17:30:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-12T17:31:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-12T17:33:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-12T17:34:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-12T17:35:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-12T17:36:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-12T17:37:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-12T17:39:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-12T17:40:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-12T17:41:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-12T17:42:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-12T17:43:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-12T17:44:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-12T17:48:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-12T17:50:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-12T17:51:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-12T17:52:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-12T17:53:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-12T17:54:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-12T17:55:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-12T17:56:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-12T17:57:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-12T17:58:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-12T17:59:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-12T18:00:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-12T18:01:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-12T18:02:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-12T18:03:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-12T18:04:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-12T18:05:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-13T23:48:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-13T23:49:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-13T23:50:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-13T23:52:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-13T23:53:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-13T23:58:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-14T12:01:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-14T12:02:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-14T12:06:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-14T23:09:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-14T23:10:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-14T23:11:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-14T23:12:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-14T23:13:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-14T23:14:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-14T23:15:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-14T23:16:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-14T23:17:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-14T23:18:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-14T23:19:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-14T23:20:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-14T23:21:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-14T23:22:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-14T23:23:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-14T23:24:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-14T23:25:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-14T23:26:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-14T23:27:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-14T23:28:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-14T23:29:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-14T23:35:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-14T23:39:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-14T23:40:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-14T23:41:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-14T23:42:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-14T23:43:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-14T23:44:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-14T23:45:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-14T23:46:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-14T23:47:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-14T23:48:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-14T23:49:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-14T23:50:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-14T23:51:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-14T23:52:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-14T23:53:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-14T23:54:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-14T23:55:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-14T23:56:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-14T23:57:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-14T23:58:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-14T23:59:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-15T00:00:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-15T00:01:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-15T00:02:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-15T00:03:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-15T00:04:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-15T00:05:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-15T00:06:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-15T00:07:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-15T00:08:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-15T00:09:00Z"
+    },
+    {
+      "pnl": 0,
+      "position": 0,
+      "time": "2026-04-20T16:08:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": -13.919999999999995,
+      "position": 40,
+      "time": "2026-04-20T16:11:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": -0.5199999999999925,
+      "position": 40,
+      "time": "2026-04-20T16:26:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": -0.4399999999999942,
+      "position": 40,
+      "time": "2026-04-20T16:29:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.20000000000000284,
+      "position": 40,
+      "time": "2026-04-21T04:39:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.34000000000000696,
+      "position": 40,
+      "time": "2026-04-21T16:47:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.32000000000000384,
+      "position": 40,
+      "time": "2026-04-22T03:54:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.30000000000000426,
+      "position": 40,
+      "time": "2026-04-22T03:56:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.30000000000000426,
+      "position": 40,
+      "time": "2026-04-22T04:18:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.3000000000000078,
+      "position": 40,
+      "time": "2026-04-22T15:57:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.3000000000000078,
+      "position": 40,
+      "time": "2026-04-22T16:02:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.28000000000000824,
+      "position": 40,
+      "time": "2026-04-22T16:17:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.28000000000000824,
+      "position": 40,
+      "time": "2026-04-22T16:55:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.28000000000000824,
+      "position": 40,
+      "time": "2026-04-22T16:56:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.26000000000000867,
+      "position": 40,
+      "time": "2026-04-22T16:59:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.26000000000000867,
+      "position": 40,
+      "time": "2026-04-22T17:00:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.2600000000000051,
+      "position": 40,
+      "time": "2026-04-23T04:01:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.2600000000000051,
+      "position": 40,
+      "time": "2026-04-23T04:17:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.24000000000000554,
+      "position": 40,
+      "time": "2026-04-23T04:20:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.24000000000000554,
+      "position": 40,
+      "time": "2026-04-23T04:26:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.24000000000000554,
+      "position": 40,
+      "time": "2026-04-23T04:50:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.24000000000000554,
+      "position": 40,
+      "time": "2026-04-23T05:01:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.36000000000000654,
+      "position": 40,
+      "time": "2026-04-23T15:56:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.36000000000000654,
+      "position": 40,
+      "time": "2026-04-23T15:57:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.36000000000000654,
+      "position": 40,
+      "time": "2026-04-23T15:58:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.36000000000000654,
+      "position": 40,
+      "time": "2026-04-23T15:59:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.36000000000000654,
+      "position": 40,
+      "time": "2026-04-23T16:00:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.36000000000000654,
+      "position": 40,
+      "time": "2026-04-23T16:01:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.36000000000000654,
+      "position": 40,
+      "time": "2026-04-23T16:02:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.36000000000000654,
+      "position": 40,
+      "time": "2026-04-23T16:03:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.36000000000000654,
+      "position": 40,
+      "time": "2026-04-23T16:04:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.36000000000000654,
+      "position": 40,
+      "time": "2026-04-23T16:05:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.36000000000000654,
+      "position": 40,
+      "time": "2026-04-23T16:06:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.36000000000000654,
+      "position": 40,
+      "time": "2026-04-23T16:07:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.36000000000000654,
+      "position": 40,
+      "time": "2026-04-23T16:08:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.36000000000000654,
+      "position": 40,
+      "time": "2026-04-23T16:09:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.36000000000000654,
+      "position": 40,
+      "time": "2026-04-23T16:10:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.36000000000000654,
+      "position": 40,
+      "time": "2026-04-23T16:12:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.36000000000000654,
+      "position": 40,
+      "time": "2026-04-23T16:13:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.36000000000000654,
+      "position": 40,
+      "time": "2026-04-23T16:15:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.36000000000000654,
+      "position": 40,
+      "time": "2026-04-23T16:16:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.36000000000000654,
+      "position": 40,
+      "time": "2026-04-23T16:17:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": -0.1799999999999926,
+      "position": 40,
+      "time": "2026-04-23T16:18:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": -0.13999999999999346,
+      "position": 40,
+      "time": "2026-04-23T16:19:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 7.105427357601002e-15,
+      "position": 40,
+      "time": "2026-04-23T16:20:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.02000000000000668,
+      "position": 40,
+      "time": "2026-04-23T16:21:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 7.105427357601002e-15,
+      "position": 40,
+      "time": "2026-04-23T16:22:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.06000000000000938,
+      "position": 40,
+      "time": "2026-04-23T16:23:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": -0.5399999999999956,
+      "position": 40,
+      "time": "2026-04-23T16:24:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": -0.49999999999999645,
+      "position": 40,
+      "time": "2026-04-23T16:25:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": -0.4999999999999929,
+      "position": 40,
+      "time": "2026-04-23T16:26:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": -0.41999999999999815,
+      "position": 40,
+      "time": "2026-04-23T16:27:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": -0.5799999999999983,
+      "position": 40,
+      "time": "2026-04-23T16:28:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": -0.4199999999999946,
+      "position": 40,
+      "time": "2026-04-23T16:29:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": -0.4199999999999946,
+      "position": 40,
+      "time": "2026-04-23T16:30:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": -0.3199999999999932,
+      "position": 40,
+      "time": "2026-04-23T16:31:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": -0.09999999999999076,
+      "position": 40,
+      "time": "2026-04-23T16:32:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": -0.21999999999999176,
+      "position": 40,
+      "time": "2026-04-23T16:33:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": -0.21999999999999176,
+      "position": 40,
+      "time": "2026-04-23T16:34:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": -0.21999999999999176,
+      "position": 40,
+      "time": "2026-04-23T16:35:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": -0.4799999999999933,
+      "position": 40,
+      "time": "2026-04-23T16:36:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": -0.399999999999995,
+      "position": 40,
+      "time": "2026-04-23T16:37:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": -0.399999999999995,
+      "position": 40,
+      "time": "2026-04-23T16:38:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": -0.33999999999999275,
+      "position": 40,
+      "time": "2026-04-23T16:40:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": -0.2599999999999909,
+      "position": 40,
+      "time": "2026-04-23T16:42:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": -0.2999999999999936,
+      "position": 40,
+      "time": "2026-04-23T16:43:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": -0.27999999999999403,
+      "position": 40,
+      "time": "2026-04-23T16:44:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": -0.27999999999999403,
+      "position": 40,
+      "time": "2026-04-23T16:45:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": -0.27999999999999403,
+      "position": 40,
+      "time": "2026-04-23T16:46:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": -0.27999999999999403,
+      "position": 40,
+      "time": "2026-04-23T16:48:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.28000000000000824,
+      "position": 40,
+      "time": "2026-04-23T16:49:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.28000000000000824,
+      "position": 40,
+      "time": "2026-04-23T16:50:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": -0.4399999999999942,
+      "position": 40,
+      "time": "2026-04-23T16:51:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": -0.4399999999999942,
+      "position": 40,
+      "time": "2026-04-23T16:52:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": -0.5599999999999952,
+      "position": 40,
+      "time": "2026-04-23T16:54:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": -0.6799999999999962,
+      "position": 40,
+      "time": "2026-04-23T16:55:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": -0.6799999999999962,
+      "position": 40,
+      "time": "2026-04-23T16:56:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": -0.6799999999999962,
+      "position": 40,
+      "time": "2026-04-23T16:57:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": -0.6999999999999922,
+      "position": 40,
+      "time": "2026-04-23T16:58:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": -0.6999999999999922,
+      "position": 40,
+      "time": "2026-04-23T16:59:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": -0.49999999999999645,
+      "position": 40,
+      "time": "2026-04-23T17:00:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": -0.17999999999999616,
+      "position": 40,
+      "time": "2026-04-23T17:01:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": -0.17999999999999616,
+      "position": 40,
+      "time": "2026-04-23T17:02:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": -0.17999999999999616,
+      "position": 40,
+      "time": "2026-04-23T17:03:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.16000000000000725,
+      "position": 40,
+      "time": "2026-04-24T04:04:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.16000000000000725,
+      "position": 40,
+      "time": "2026-04-24T04:05:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.16000000000000725,
+      "position": 40,
+      "time": "2026-04-24T04:06:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.16000000000000725,
+      "position": 40,
+      "time": "2026-04-24T04:07:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.16000000000000725,
+      "position": 40,
+      "time": "2026-04-24T04:11:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.16000000000000725,
+      "position": 40,
+      "time": "2026-04-24T04:14:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.16000000000000725,
+      "position": 40,
+      "time": "2026-04-24T04:17:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.16000000000000725,
+      "position": 40,
+      "time": "2026-04-24T04:18:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.16000000000000725,
+      "position": 40,
+      "time": "2026-04-24T04:19:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.16000000000000725,
+      "position": 40,
+      "time": "2026-04-24T04:22:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.16000000000000725,
+      "position": 40,
+      "time": "2026-04-24T04:26:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.16000000000000725,
+      "position": 40,
+      "time": "2026-04-24T04:31:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.16000000000000725,
+      "position": 40,
+      "time": "2026-04-24T04:36:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.16000000000000725,
+      "position": 40,
+      "time": "2026-04-24T04:37:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.16000000000000725,
+      "position": 40,
+      "time": "2026-04-24T04:41:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.16000000000000725,
+      "position": 40,
+      "time": "2026-04-24T04:44:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.16000000000000725,
+      "position": 40,
+      "time": "2026-04-24T04:45:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.16000000000000725,
+      "position": 40,
+      "time": "2026-04-24T04:50:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.16000000000000725,
+      "position": 40,
+      "time": "2026-04-24T04:51:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.16000000000000725,
+      "position": 40,
+      "time": "2026-04-24T04:52:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.16000000000000725,
+      "position": 40,
+      "time": "2026-04-24T04:53:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.16000000000000725,
+      "position": 40,
+      "time": "2026-04-24T04:54:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 7.105427357601002e-15,
+      "position": 40,
+      "time": "2026-04-24T04:55:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 7.105427357601002e-15,
+      "position": 40,
+      "time": "2026-04-24T04:57:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 7.105427357601002e-15,
+      "position": 40,
+      "time": "2026-04-24T05:02:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.18000000000000327,
+      "position": 40,
+      "time": "2026-04-24T16:02:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.18000000000000327,
+      "position": 40,
+      "time": "2026-04-24T16:03:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.18000000000000327,
+      "position": 40,
+      "time": "2026-04-24T16:06:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.18000000000000327,
+      "position": 40,
+      "time": "2026-04-24T16:19:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.18000000000000327,
+      "position": 40,
+      "time": "2026-04-24T16:21:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.18000000000000327,
+      "position": 40,
+      "time": "2026-04-24T16:36:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.18000000000000327,
+      "position": 40,
+      "time": "2026-04-24T16:38:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.18000000000000327,
+      "position": 40,
+      "time": "2026-04-24T16:45:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.18000000000000327,
+      "position": 40,
+      "time": "2026-04-24T16:47:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.18000000000000327,
+      "position": 40,
+      "time": "2026-04-24T16:48:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.18000000000000327,
+      "position": 40,
+      "time": "2026-04-24T16:50:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.18000000000000327,
+      "position": 40,
+      "time": "2026-04-24T16:54:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.20000000000000284,
+      "position": 40,
+      "time": "2026-04-24T16:57:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 0.20000000000000284,
+      "position": 40,
+      "time": "2026-04-24T16:58:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": -0.039999999999995595,
+      "position": 40,
+      "time": "2026-04-24T16:59:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": -0.039999999999995595,
+      "position": 40,
+      "time": "2026-04-24T17:01:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": -0.17999999999999616,
+      "position": 40,
+      "time": "2026-04-24T17:02:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": -0.19999999999999574,
+      "position": 40,
+      "time": "2026-04-24T17:03:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": -0.019999999999992468,
+      "position": 40,
+      "time": "2026-04-24T17:04:00Z"
+    },
+    {
+      "exposure": 19.62,
+      "pnl": 7.105427357601002e-15,
+      "position": 40,
+      "time": "2026-04-24T17:05:00Z"
+    },
+    {
+      "pnl": 0.3800000000000061,
+      "position": 0,
+      "time": "2026-04-24T22:50:53Z"
+    },
+    {
+      "pnl": 0.3800000000000061,
+      "position": 0,
+      "time": "2026-04-27T11:29:00Z"
+    },
+    {
+      "pnl": 0.3800000000000061,
+      "position": 0,
+      "time": "2026-04-27T11:31:00Z"
+    },
+    {
+      "pnl": 0.3800000000000061,
+      "position": 0,
+      "time": "2026-04-27T23:22:00Z"
+    },
+    {
+      "pnl": 0.3800000000000061,
+      "position": 0,
+      "time": "2026-04-28T00:08:00Z"
+    }
+  ],
+  "meta": {
+    "candle_interval_seconds": 60,
+    "data_granularity": "kalshi_1m_ohlc_top_of_book",
+    "data_quality": {
+      "candidate_markets": 328,
+      "candles_loaded": 40374,
+      "events_discovered": 10,
+      "events_in_window": 4,
+      "events_simulated": 4,
+      "one_sided_candles": 7959,
+      "two_sided_candles": 32415
+    },
+    "data_source": "kalshi_api",
+    "execution_model": "next_bar_top_of_book_return_metrics_live_resolver_unannualized_sharpe_v4",
+    "fee_model_version": "kalshi_2026_02_05_with_cent_alignment_v1",
+    "period_days": 16,
+    "platform": "kalshi",
+    "positions_settled_by_outcome": 40,
+    "requested_end_time": "2026-04-28T12:14:00Z",
+    "requested_start_time": "2026-04-12T12:14:00Z",
+    "resolved_markets": [
+      {
+        "close_time": "2026-04-12T23:14:46Z",
+        "ticker": "KXPGATOUR-MAST26-JKNA"
+      },
+      {
+        "close_time": "2026-04-15T21:16:01Z",
+        "ticker": "KXPGATOUR-RBH26-WCLA"
+      },
+      {
+        "close_time": "2026-04-24T22:50:53Z",
+        "ticker": "KXPGATOUR-ZUCONO26-BAST"
+      },
+      {
+        "close_time": "2026-04-28T21:31:58Z",
+        "ticker": "KXPGATOUR-CAC26-KMIT"
+      }
+    ],
+    "selector": "ticker_series_fallback",
+    "settlement_model_version": "settlement_aware_binary_payout_v2",
+    "slippage_model_version": "top_of_book_bid_ask_v1",
+    "validation_scheme": "single_window_in_sample"
+  },
+  "response_meta": {
+    "equity_curve_downsampled": false,
+    "equity_curve_points_original": 239,
+    "equity_curve_points_returned": 239,
+    "trades_dropped": true,
+    "trades_original_count": 41
+  },
+  "summary": {
+    "capital_used": 19.62,
+    "end_time": "2026-04-28T00:08:00Z",
+    "fill_ratio": 1,
+    "gross_pnl": 0.78,
+    "losing_trades": 0,
+    "maker_fill_rate": 0.9756,
+    "markets_simulated": 4,
+    "max_drawdown": -13.92,
+    "max_exposure": 19.62,
+    "net_pnl": 0.38,
+    "percent_max_drawdown": -69.6,
+    "return_on_max_exposure": 1.94,
+    "roi_pct": 1.9,
+    "sharpe_ratio": 0.04,
+    "start_time": "2026-04-12T17:14:00Z",
+    "starting_capital": 20,
+    "total_fees": 0.4,
+    "total_pnl": 0.38,
+    "total_slippage": 0,
+    "total_trades": 41,
+    "win_rate": 1,
+    "winning_trades": 1
+  }
+}

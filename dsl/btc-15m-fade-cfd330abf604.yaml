@@ -1,0 +1,19 @@
+
+version: 1
+platform: kalshi
+strategy: mean_reversion
+strategy_name: "BTC 15m Fade"
+market:
+  series_ticker: "KXBTC15M"
+risk:
+  max_position: 20
+  price_floor: 0.01
+  price_ceiling: 0.99
+loop:
+  interval: 10
+params:
+  entry_low: 0.15
+  entry_high: 0.85
+  exit_target: 0.50
+  cooldown: 60
+

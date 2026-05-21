@@ -1,0 +1,37 @@
+version: 1
+platform: polymarket_us
+strategy: custom
+strategy_name: "NYC Temp Fade"
+market:
+  slug: "tc-temp-nychigh-2026-05-20-lt89f"
+risk:
+  max_position: 10
+  price_floor: 0.05
+  price_ceiling: 0.95
+loop:
+  interval: 60
+edge:
+  weather:
+    provider: nws
+    station: KLGA
+    fields: [current_temp_f, forecast_high_f]
+    refresh: 5m
+rules:
+  - name: exit_position
+    when:
+      all:
+        - field: position_size
+          op: ">"
+          value: 0
+    action: sell_all
+  - name: forecast_out_of_range
+    when:
+      any:
+        - field: edge.weather.forecast_high_f
+          op: "<"
+          value: 56
+        - field: edge.weather.current_temp_f
+          op: ">"
+          value: 59
+    action: buy_no
+    size: 1

@@ -1,0 +1,54 @@
+version: 1
+platform: kalshi
+strategy: custom
+
+market:
+  series_ticker: "KXBTC15M"
+
+edge:
+  btc: { provider: coinbase, symbol: BTC-USD, fields: [price, change_4h, vwap_1h], refresh: 10s }
+
+risk:
+  max_position: 20
+  price_floor: 0.05
+  price_ceiling: 0.95
+  max_loss: 8.0
+
+loop:
+  interval: 10
+
+rules:
+  - name: buy_yes_4h_up
+    when:
+      all:
+        - field: edge.btc.change_4h
+          op: ">"
+          value: 0
+        - field: price
+          op: "<"
+          value: 0.65
+        - field: spread
+          op: "<"
+          value: 0.03
+        - field: position_size
+          op: "<"
+          value: 20
+    action: buy_yes
+    size: 5
+
+  - name: take_profit
+    when:
+      all:
+        - field: price
+          op: ">"
+          value: 0.70
+    action: sell_all
+
+  - name: stop_loss
+    when:
+      all:
+        - field: unrealized_pnl
+          op: "<"
+          value: -8.0
+    action: sell_all
+

@@ -1,0 +1,17 @@
+version: 1
+platform: kalshi
+strategy: spread_capture
+market:
+  series_ticker: "KXBTC15M"
+risk:
+  max_position: 1
+  price_floor: 0.05
+  price_ceiling: 0.95
+  max_loss: 1.00
+loop:
+  interval: 10
+params:
+  spread_floor: 0.02
+  order_count: 1
+  post_only: true
+  refresh_on_fill: true

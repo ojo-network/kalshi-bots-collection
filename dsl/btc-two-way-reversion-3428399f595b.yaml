@@ -1,0 +1,82 @@
+version: 1
+platform: kalshi
+strategy: custom
+strategy_name: "BTC Two-Way Reversion"
+market:
+  series_ticker: "KXBTC15M"
+risk:
+  max_position: 20
+  price_floor: 0.05
+  price_ceiling: 0.95
+loop:
+  interval: 10
+rules:
+  - name: buy_yes_cheap
+    when:
+      all:
+        - field: price
+          op: "<"
+          value: 0.15
+        - field: spread
+          op: "<"
+          value: 0.03
+        - field: position_size
+          op: "=="
+          value: 0
+        - field: time_to_expiry
+          op: ">"
+          value: "3m"
+    action: buy_yes
+    size: 20
+
+  - name: buy_no_expensive
+    when:
+      all:
+        - field: price
+          op: ">"
+          value: 0.85
+        - field: spread
+          op: "<"
+          value: 0.03
+        - field: position_size
+          op: "=="
+          value: 0
+        - field: time_to_expiry
+          op: ">"
+          value: "3m"
+    action: buy_no
+    size: 20
+
+  - name: exit_pnl_target
+    when:
+      all:
+        - field: position_size
+          op: ">"
+          value: 0
+        - field: unrealized_pnl
+          op: ">"
+          value: 5.0
+    action: sell_all
+
+  - name: stop_loss
+    when:
+      all:
+        - field: position_size
+          op: ">"
+          value: 0
+        - field: unrealized_pnl
+          op: "<"
+          value: -5.0
+    action: sell_all
+
+  - name: time_stop
+    when:
+      all:
+        - field: position_size
+          op: ">"
+          value: 0
+        - field: time_to_expiry
+          op: "<"
+          value: "2m"
+    action: sell_all
+

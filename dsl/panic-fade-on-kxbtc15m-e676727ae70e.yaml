@@ -1,0 +1,15 @@
+version: 1
+platform: kalshi
+strategy: panic_fade
+market:
+  series_ticker: KXBTC15M
+risk:
+  max_position: 100
+  price_floor: 0.05
+  price_ceiling: 0.95
+loop:
+  interval: 60
+params:
+  panic_threshold: 0.03
+  fade_size: 20
+

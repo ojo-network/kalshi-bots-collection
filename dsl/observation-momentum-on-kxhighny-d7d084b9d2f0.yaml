@@ -1,0 +1,35 @@
+version: 1
+platform: kalshi
+strategy: observation_momentum
+
+market:
+  series_ticker: "KXHIGHNY"
+
+risk:
+  max_position: 8
+  price_floor: 0.05
+  price_ceiling: 0.95
+
+loop:
+  interval: 60
+
+edge:
+  nyc:
+    provider: nws
+    station: KLGA
+    fields:
+      - current_temp_f
+      - forecast_high_f
+      - temp_delta_from_forecast_high_f
+      - temp_hour_1
+      - temp_hour_3
+      - temp_hour_6
+      - precip_prob
+      - alert_active
+    refresh: 60s
+
+params:
+  lookback_periods: 5
+  momentum_threshold: 0.03
+  position_scale: linear
+

@@ -1,0 +1,114 @@
+version: 1
+platform: kalshi
+strategy: custom
+market:
+  series_ticker: "KXBTC15M"
+risk:
+  max_position: 6
+  price_floor: 0.10
+  price_ceiling: 0.90
+  max_loss: 5.0
+loop:
+  interval: 10
+edge:
+  btc:
+    provider: coinbase
+    symbol: BTC-USD
+    fields: [price, vwap_1h, change_15m, change_5m]
+    refresh: 5s
+rules:
+  - name: reversion_buy_yes
+    when:
+      all:
+        - field: price
+          op: "<"
+          value: 0.18
+        - field: edge.btc.change_5m
+          op: "<"
+          value: -1.5
+        - field: edge.btc.price
+          op: "<"
+          value_field: edge.btc.vwap_1h
+        - field: time_to_expiry
+          op: ">"
+          value: "10m"
+    action: buy_yes
+    size: 3
+
+  - name: reversion_buy_no
+    when:
+      all:
+        - field: price
+          op: ">"
+          value: 0.82
+        - field: edge.btc.change_5m
+          op: ">"
+          value: 1.5
+        - field: edge.btc.price
+          op: ">"
+          value_field: edge.btc.vwap_1h
+        - field: time_to_expiry
+          op: ">"
+          value: "10m"
+    action: buy_no
+    size: 3
+
+  - name: momentum_buy_yes
+    when:
+      all:
+        - field: price
+          op: "<"
+          value: 0.30
+        - field: edge.btc.change_15m
+          op: "<"
+          value: -0.5
+        - field: edge.btc.price
+          op: "<"
+          value_field: edge.btc.vwap_1h
+        - field: time_to_expiry
+          op: ">"
+          value: "9m"
+    action: buy_yes
+    size: 2
+
+  - name: momentum_buy_no
+    when:
+      all:
+        - field: price
+          op: ">"
+          value: 0.70
+        - field: edge.btc.change_15m
+          op: ">"
+          value: 0.5
+        - field: edge.btc.price
+          op: ">"
+          value_field: edge.btc.vwap_1h
+        - field: time_to_expiry
+          op: ">"
+          value: "9m"
+    action: buy_no
+    size: 2
+
+  - name: exit_profit
+    when:
+      all:
+        - field: unrealized_pnl
+          op: ">"
+          value: 5.0
+    action: sell_all
+
+  - name: exit_stop_loss
+    when:
+      all:
+        - field: unrealized_pnl
+          op: "<"
+          value: -3.0
+    action: sell_all
+
+  - name: exit_time
+    when:
+      all:
+        - field: time_to_expiry
+          op: "<"
+          value: "1m"
+    action: sell_all

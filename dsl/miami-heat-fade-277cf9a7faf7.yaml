@@ -1,0 +1,56 @@
+version: 1
+platform: kalshi
+strategy: custom
+strategy_name: "Miami Heat Fade"
+market:
+  ticker: "KXHIGHMIA-26MAY14-T93"
+risk:
+  max_position: 20
+  price_floor: 0.05
+  price_ceiling: 0.95
+  max_loss: 10.0
+loop:
+  interval: 60
+edge:
+  kmia:
+    provider: nws
+    station: KMIA
+    fields:
+      - forecast_high_f
+      - temp_delta_from_forecast_high_f
+    refresh: 60s
+rules:
+  - name: fade_extreme_spike
+    when:
+      all:
+        - field: edge.kmia.forecast_high_f
+          op: ">="
+          value: 94
+        - field: price
+          op: ">"
+          value: 0.20
+        - field: position_size
+          op: "<"
+          value: 20
+    action: buy_no
+    size: 5
+
+  - name: exit_profit
+    when:
+      any:
+        - field: unrealized_pnl
+          op: ">"
+          value: 8.0
+        - field: price
+          op: "<"
+          value: 0.05
+    action: sell_all
+
+  - name: stop_loss
+    when:
+      all:
+        - field: unrealized_pnl
+          op: "<"
+          value: -10.0
+    action: sell_all
+

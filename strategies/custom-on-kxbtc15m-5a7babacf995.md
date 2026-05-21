@@ -1,0 +1,67 @@
+# Custom on KXBTC15M
+
+[Open this strategy on Turbine](https://www.turbinefi.com/backtest/custom-on-kxbtc15m-5a7babacf995) | [Browse the full Turbine strategy library](https://www.turbinefi.com/strategies)
+
+This is a custom rule-based bot tuned to specific entry and exit conditions.
+
+## Backtest Snapshot
+
+| Metric | Value |
+| --- | ---: |
+| Net PnL | $-2,937.13 |
+| ROI on risk capital | -2937.13% |
+| Sharpe | 0.04 |
+| Win rate | 33.93% |
+| Max drawdown | $-3,329.98 |
+| Trades | 6392 |
+
+Backtest window: `2026-03-28T00:00:00Z` to `2026-04-20T00:00:00Z`.
+
+## Strategy Spec
+
+- **Platform:** kalshi
+- **Kind:** custom
+- **Markets:** See DSL
+- No structured parameters returned by the public API.
+
+## DSL
+
+```yaml
+version: 1
+platform: kalshi
+strategy: custom
+market:
+  series_ticker: KXBTC15M
+risk:
+  max_position: 100
+  price_floor: 0.05
+  price_ceiling: 0.95
+loop:
+  interval: 30
+rules:
+  - name: entry
+    when:
+      all:
+        - field: time_to_expiry
+          op: <
+          value: 6h
+        - field: price
+          op: ">"
+          value: 0.7
+    action: buy_no
+    size: 20
+  - name: exit
+    when:
+      any:
+        - field: price
+          op: <
+          value: 0.55
+    action: sell_all
+
+```
+
+## Notes
+
+Backtests are hypothetical research results, not investment advice. Past performance does not predict future results. Prediction-market trading can result in total loss.
+
+The canonical, interactive version of this strategy lives on Turbine: https://www.turbinefi.com/backtest/custom-on-kxbtc15m-5a7babacf995

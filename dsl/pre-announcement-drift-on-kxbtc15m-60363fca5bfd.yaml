@@ -1,0 +1,15 @@
+version: 1
+platform: kalshi
+strategy: pre_announcement_drift
+market:
+  series_ticker: KXBTC15M
+risk:
+  max_position: 1000
+  price_floor: 0.05
+  price_ceiling: 0.95
+loop:
+  interval: 60
+params:
+  entry_hours_before: 2
+  blackout_minutes_before: 0
+

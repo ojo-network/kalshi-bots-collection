@@ -1,0 +1,16 @@
+version: 1
+platform: kalshi
+strategy: mean_reversion
+market:
+  series_ticker: KXBTC15M
+risk:
+  max_position: 100
+  price_floor: 0.05
+  price_ceiling: 0.95
+loop:
+  interval: 120
+params:
+  entry_low: 0.3
+  entry_high: 0.6
+  cooldown: 30
+

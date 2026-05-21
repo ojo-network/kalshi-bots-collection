@@ -1,0 +1,79 @@
+version: 1
+platform: kalshi
+strategy: custom
+strategy_name: "Tennis Heavy Favorites"
+market:
+  series_ticker: "KXATPMATCH"
+risk:
+  max_position: 6
+  price_floor: 0.80
+  price_ceiling: 0.99
+  max_loss: 7.00
+loop:
+  interval: 30
+rules:
+  - name: closing_time_entry
+    when:
+      all:
+        - field: position_size
+          op: "<"
+          value: 6
+        - field: price
+          op: ">="
+          value: 0.97
+        - field: price
+          op: "<="
+          value: 0.99
+        - field: spread
+          op: "<"
+          value: 0.02
+        - field: volume
+          op: ">"
+          value: 5000
+    action: buy_yes
+    size: 1
+
+  - name: closing_scalp
+    when:
+      all:
+        - field: unrealized_pnl
+          op: ">"
+          value: 0.03
+    action: sell_all
+
+  - name: heavy_fav_entry
+    when:
+      all:
+        - field: position_size
+          op: "<"
+          value: 6
+        - field: price
+          op: ">="
+          value: 0.80
+        - field: price
+          op: "<"
+          value: 0.97
+        - field: spread
+          op: "<"
+          value: 0.03
+        - field: volume
+          op: ">"
+          value: 1000
+    action: buy_yes
+    size: 1
+
+  - name: scalp_profit
+    when:
+      all:
+        - field: unrealized_pnl
+          op: ">"
+          value: 0.06
+    action: sell_all
+
+  - name: cut_loser
+    when:
+      all:
+        - field: unrealized_pnl
+          op: "<"
+          value: -0.10
+    action: sell_all

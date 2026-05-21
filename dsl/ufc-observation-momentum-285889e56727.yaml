@@ -1,0 +1,18 @@
+version: 1
+platform: kalshi
+strategy_name: "UFC Observation Momentum"
+strategy: observation_momentum
+market:
+  series_ticker: KXUFCMOV
+risk:
+  max_position: 10
+  price_floor: 0.20
+  price_ceiling: 0.80
+  max_loss: 10.0
+loop:
+  interval: 60
+params:
+  lookback_periods: 8
+  momentum_threshold: 0.10
+  position_scale: 0.3
+

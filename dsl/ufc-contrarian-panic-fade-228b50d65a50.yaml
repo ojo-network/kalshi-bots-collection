@@ -1,0 +1,19 @@
+version: 1
+platform: kalshi
+strategy_name: "UFC Contrarian Panic Fade"
+strategy: panic_fade
+market:
+  series_ticker: KXUFCMOV
+risk:
+  max_position: 10
+  price_floor: 0.15
+  price_ceiling: 0.85
+  max_loss: 10.0
+loop:
+  interval: 60
+params:
+  panic_threshold: 0.12
+  fade_size: 4
+  recovery_exit: 0.20
+  max_fades: 3
+

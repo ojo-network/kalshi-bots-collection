@@ -1,0 +1,63 @@
+version: 1
+platform: kalshi
+strategy: custom
+
+market:
+  series_ticker: "KXBTC15M"
+
+risk:
+  max_position: 20
+  price_floor: 0.05
+  price_ceiling: 0.95
+  max_loss: 10.0
+
+loop:
+  interval: 10
+
+rules:
+  - name: buy_yes_at_48
+    when:
+      all:
+        - field: price
+          op: "<="
+          value: 0.48
+        - field: position_size
+          op: "<"
+          value: 10
+        - field: time_to_expiry
+          op: ">"
+          value: "5m"
+    action: buy_yes
+    size: 5
+
+  - name: buy_no_at_48
+    when:
+      all:
+        - field: price
+          op: ">="
+          value: 0.52
+        - field: position_size
+          op: "<"
+          value: 10
+        - field: time_to_expiry
+          op: ">"
+          value: "5m"
+    action: buy_no
+    size: 5
+
+  - name: exit_profit
+    when:
+      any:
+        - field: unrealized_pnl
+          op: ">"
+          value: 3.0
+    action: sell_all
+
+  - name: stop_loss
+    when:
+      all:
+        - field: unrealized_pnl
+          op: "<"
+          value: -10.0
+    action: sell_all
+

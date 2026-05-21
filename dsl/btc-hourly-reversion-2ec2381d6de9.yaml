@@ -1,0 +1,157 @@
+version: 1
+platform: kalshi
+strategy_name: "BTC Hourly Reversion"
+strategy: custom
+market:
+  event_ticker: KXBTC-26APR2919
+risk:
+  max_position: 20
+  price_floor: 0.05
+  price_ceiling: 0.95
+  max_loss: 10.0
+loop:
+  interval: 10
+edge:
+  btc:
+    provider: coinbase
+    symbol: BTC-USD
+    fields: [change_5m, change_15m, vwap_1h]
+    refresh: 5s
+rules:
+  - name: enter_yes_tier1
+    when:
+      all:
+        - field: price
+          op: "<="
+          value: 0.20
+        - field: spread
+          op: "<"
+          value: 0.02
+        - field: volume
+          op: ">"
+          value: 10
+        - field: edge.btc.change_5m
+          op: ">"
+          value: 0.2
+        - field: edge.btc.change_15m
+          op: ">"
+          value: 0
+        - field: edge.btc.vwap_1h
+          op: ">"
+          value: 0
+    action: buy_yes
+    size: 2
+  - name: enter_yes_tier2
+    when:
+      all:
+        - field: price
+          op: "<="
+          value: 0.15
+        - field: spread
+          op: "<"
+          value: 0.02
+        - field: edge.btc.change_5m
+          op: ">"
+          value: 0.2
+        - field: edge.btc.change_15m
+          op: ">"
+          value: 0
+    action: buy_yes
+    size: 2
+  - name: enter_yes_tier3
+    when:
+      all:
+        - field: price
+          op: "<="
+          value: 0.10
+        - field: edge.btc.change_5m
+          op: ">"
+          value: 0
+        - field: edge.btc.change_15m
+          op: ">"
+          value: -0.3
+    action: buy_yes
+    size: 3
+  - name: enter_no_tier1
+    when:
+      all:
+        - field: price
+          op: ">="
+          value: 0.80
+        - field: spread
+          op: "<"
+          value: 0.02
+        - field: volume
+          op: ">"
+          value: 10
+        - field: edge.btc.change_5m
+          op: "<"
+          value: -0.2
+        - field: edge.btc.change_15m
+          op: "<"
+          value: 0
+        - field: edge.btc.vwap_1h
+          op: "<"
+          value: 0
+    action: buy_no
+    size: 2
+  - name: enter_no_tier2
+    when:
+      all:
+        - field: price
+          op: ">="
+          value: 0.85
+        - field: spread
+          op: "<"
+          value: 0.02
+        - field: edge.btc.change_5m
+          op: "<"
+          value: -0.2
+        - field: edge.btc.change_15m
+          op: "<"
+          value: 0
+    action: buy_no
+    size: 2
+  - name: enter_no_tier3
+    when:
+      all:
+        - field: price
+          op: ">="
+          value: 0.90
+        - field: edge.btc.change_5m
+          op: "<"
+          value: 0
+        - field: edge.btc.change_15m
+          op: "<"
+          value: 0.3
+    action: buy_no
+    size: 3
+  - name: exit_partial_profit
+    when:
+      all:
+        - field: unrealized_pnl
+          op: ">"
+          value: 1.00
+    action: sell_all
+    size: 0.5
+  - name: exit_take_profit
+    when:
+      all:
+        - field: unrealized_pnl
+          op: ">"
+          value: 2.50
+    action: sell_all
+  - name: exit_stop_loss
+    when:
+      all:
+        - field: unrealized_pnl
+          op: "<"
+          value: -4.00
+    action: sell_all
+  - name: exit_time_decay
+    when:
+      all:
+        - field: time_to_expiry
+          op: "<"
+          value: "5m"
+    action: sell_all

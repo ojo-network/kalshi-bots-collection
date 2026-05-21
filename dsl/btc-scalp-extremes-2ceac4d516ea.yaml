@@ -1,0 +1,53 @@
+version: 1
+platform: kalshi
+strategy: custom
+strategy_name: "BTC Scalp Extremes"
+market:
+  series_ticker: "KXBTC15M"
+risk:
+  max_position: 5
+  price_floor: 0.01
+  price_ceiling: 0.99
+loop:
+  interval: 10
+rules:
+  - name: buy_no_at_extreme
+    when:
+      all:
+        - field: price
+          op: ">="
+          value: 0.99
+        - field: position_size
+          op: "=="
+          value: 0
+    action: buy_no
+    size: 5
+
+  - name: buy_yes_at_extreme
+    when:
+      all:
+        - field: price
+          op: "<="
+          value: 0.01
+        - field: position_size
+          op: "=="
+          value: 0
+    action: buy_yes
+    size: 5
+
+  - name: hold_to_resolution
+    when:
+      all:
+        - field: position_size
+          op: ">"
+          value: 0
+    action: skip
+
+  - name: emergency_exit
+    when:
+      all:
+        - field: time_to_expiry
+          op: "<="
+          value: "10s"
+    action: sell_all
+

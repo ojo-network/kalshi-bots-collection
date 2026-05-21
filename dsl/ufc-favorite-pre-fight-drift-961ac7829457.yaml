@@ -1,0 +1,53 @@
+version: 1
+platform: kalshi
+strategy_name: "UFC Favorite Pre-Fight Drift"
+strategy: custom
+market:
+  series_ticker: KXUFCMOV
+risk:
+  max_position: 10
+  price_floor: 0.55
+  price_ceiling: 0.90
+  max_loss: 10.0
+loop:
+  interval: 60
+rules:
+  - name: favorite_entry
+    when:
+      all:
+        - field: time_to_expiry
+          op: "<"
+          value: "3h"
+        - field: price
+          op: ">"
+          value: 0.60
+        - field: price
+          op: "<"
+          value: 0.80
+    action: buy_yes
+    size: 4
+  - name: profit_exit
+    when:
+      any:
+        - field: price
+          op: ">"
+          value: 0.92
+        - field: unrealized_pnl
+          op: ">"
+          value: 3.0
+    action: sell_all
+  - name: stop_loss
+    when:
+      all:
+        - field: unrealized_pnl
+          op: "<"
+          value: -4.0
+    action: sell_all
+  - name: late_exit
+    when:
+      all:
+        - field: time_to_expiry
+          op: "<"
+          value: "20m"
+    action: sell_all
+

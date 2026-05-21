@@ -1,0 +1,79 @@
+version: 1
+platform: kalshi
+strategy_name: "DOGE 15m 5m Change Signal (Coinbase Edge)"
+strategy: custom
+market:
+  series_ticker: KXDOGE15M
+risk:
+  max_position: 12
+  price_floor: 0.10
+  price_ceiling: 0.90
+  max_loss: 10.0
+loop:
+  interval: 30
+edge:
+  doge:
+    provider: coinbase
+    symbol: DOGE-USD
+    fields: [change_5m, change_15m, price]
+    refresh: 10s
+rules:
+  - name: momentum_long
+    when:
+      all:
+        - field: edge.doge.change_5m
+          op: ">"
+          value: 0.002
+        - field: edge.doge.change_15m
+          op: ">"
+          value: 0.004
+        - field: price
+          op: ">"
+          value: 0.25
+        - field: price
+          op: "<"
+          value: 0.75
+    action: buy_yes
+    size: 4
+  - name: momentum_short
+    when:
+      all:
+        - field: edge.doge.change_5m
+          op: "<"
+          value: -0.002
+        - field: edge.doge.change_15m
+          op: "<"
+          value: -0.004
+        - field: price
+          op: ">"
+          value: 0.30
+        - field: price
+          op: "<"
+          value: 0.80
+    action: buy_no
+    size: 4
+  - name: profit_exit
+    when:
+      any:
+        - field: unrealized_pnl
+          op: ">"
+          value: 2.5
+        - field: price
+          op: ">"
+          value: 0.82
+    action: sell_all
+  - name: stop_loss
+    when:
+      all:
+        - field: unrealized_pnl
+          op: "<"
+          value: -3.5
+    action: sell_all
+  - name: time_exit
+    when:
+      all:
+        - field: time_to_expiry
+          op: "<"
+          value: "2m"
+    action: sell_all
+

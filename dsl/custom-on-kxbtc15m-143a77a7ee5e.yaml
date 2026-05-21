@@ -1,0 +1,45 @@
+version: 1
+platform: kalshi
+strategy: custom
+market:
+  series_ticker: "KXBTC15M"
+risk:
+  max_position: 15
+  price_floor: 0.05
+  price_ceiling: 0.95
+loop:
+  interval: 10
+rules:
+  - name: fade_optimism
+    when:
+      all:
+        - field: price
+          op: ">="
+          value: 0.90
+        - field: position_size
+          op: "<"
+          value: 15
+        - field: time_to_expiry
+          op: "<"
+          value: "12m"
+    action: buy_no
+    size: 5
+
+  - name: take_profit
+    when:
+      all:
+        - field: price
+          op: "<="
+          value: 0.50
+        - field: position_size
+          op: ">"
+          value: 0
+    action: sell_all
+
+  - name: stop_loss
+    when:
+      all:
+        - field: unrealized_pnl
+          op: "<"
+          value: -10.0
+    action: sell_all

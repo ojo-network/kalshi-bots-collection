@@ -1,0 +1,18 @@
+version: 1
+platform: kalshi
+strategy_name: "NYC Observation Momentum"
+strategy: observation_momentum
+market:
+  series_ticker: KXHIGHNY
+risk:
+  max_position: 20
+  price_floor: 0.15
+  price_ceiling: 0.85
+  max_loss: 20.0
+loop:
+  interval: 60
+params:
+  lookback_periods: 6
+  momentum_threshold: 0.05
+  position_scale: 0.5
+

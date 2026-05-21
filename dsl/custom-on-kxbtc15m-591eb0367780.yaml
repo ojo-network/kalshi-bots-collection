@@ -1,0 +1,99 @@
+version: 1
+platform: kalshi
+strategy: custom
+market:
+  series_ticker: "KXBTC15M"
+risk:
+  max_position: 5
+  price_floor: 0.15
+  price_ceiling: 0.85
+  max_loss: 3.0
+loop:
+  interval: 10
+edge:
+  btc:
+    provider: coinbase
+    symbol: BTC-USD
+    fields:
+      - change_5m
+      - ema_12_1m
+      - sma_20_1m
+    refresh: 5s
+rules:
+  - name: buy_yes_bullish_cross
+    when:
+      all:
+        - field: edge.btc.ema_12_1m
+          op: ">"
+          value_field: edge.btc.sma_20_1m
+        - field: edge.btc.change_5m
+          op: ">"
+          value: 0.20
+        - field: price
+          op: "<"
+          value: 0.50
+        - field: time_to_expiry
+          op: ">"
+          value: "6m"
+        - field: position_size
+          op: "=="
+          value: 0
+    action: buy_yes
+    size: 3
+
+  - name: buy_no_bearish_cross
+    when:
+      all:
+        - field: edge.btc.ema_12_1m
+          op: "<"
+          value_field: edge.btc.sma_20_1m
+        - field: edge.btc.change_5m
+          op: "<"
+          value: -0.20
+        - field: price
+          op: ">"
+          value: 0.50
+        - field: time_to_expiry
+          op: ">"
+          value: "6m"
+        - field: position_size
+          op: "=="
+          value: 0
+    action: buy_no
+    size: 3
+
+  - name: exit_profit
+    when:
+      all:
+        - field: unrealized_pnl
+          op: ">"
+          value: 1.50
+    action: sell_all
+
+  - name: exit_signal_flip
+    when:
+      all:
+        - field: edge.btc.ema_12_1m
+          op: "<"
+          value_field: edge.btc.sma_20_1m
+        - field: position_size
+          op: ">"
+          value: 0
+    action: sell_all
+
+  - name: exit_time
+    when:
+      all:
+        - field: time_to_expiry
+          op: "<"
+          value: "2m"
+    action: sell_all
+
+  - name: exit_stop_loss
+    when:
+      all:
+        - field: unrealized_pnl
+          op: "<"
+          value: -3.0
+    action: sell_all
+

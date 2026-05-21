@@ -1,0 +1,19 @@
+version: 1
+platform: kalshi
+strategy_name: "Chicago Cheap-YES Mean Reversion"
+strategy: mean_reversion
+market:
+  series_ticker: KXHIGHCHI
+risk:
+  max_position: 20
+  price_floor: 0.05
+  price_ceiling: 0.40
+  max_loss: 15.0
+loop:
+  interval: 60
+params:
+  entry_low: 0.08
+  entry_high: 0.20
+  exit_target: 0.35
+  cooldown: 1800
+

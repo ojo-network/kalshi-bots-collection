@@ -1,0 +1,124 @@
+version: 1
+platform: kalshi
+strategy: custom
+
+market:
+  series_ticker: "KXBTC15M"
+
+risk:
+  max_position: 10
+  price_floor: 0.05
+  price_ceiling: 0.95
+  max_loss: 10.0
+
+loop:
+  interval: 10
+
+edge:
+  btc:
+    provider: coinbase
+    symbol: BTC-USD
+    fields: [velocity_1m]
+    refresh: 10s
+
+rules:
+  - name: buy_on_velocity
+    when:
+      all:
+        - field: edge.btc.velocity_1m
+          op: ">"
+          value: 0.2
+        - field: spread
+          op: "<"
+          value: 0.03
+        - field: time_to_expiry
+          op: ">"
+          value: "5m"
+        - field: position_size
+          op: "<"
+          value: 10
+        - field: price
+          op: ">"
+          value: 0.10
+        - field: price
+          op: "<"
+          value: 0.65
+    action: buy_yes
+    size: 2
+
+  - name: reentry_pullback
+    when:
+      all:
+        - field: price
+          op: "<"
+          value: 0.45
+        - field: edge.btc.velocity_1m
+          op: ">"
+          value: 0
+        - field: spread
+          op: "<"
+          value: 0.03
+        - field: time_to_expiry
+          op: ">"
+          value: "5m"
+        - field: position_size
+          op: "<"
+          value: 10
+    action: buy_yes
+    size: 2
+
+  - name: scale_out_half
+    when:
+      all:
+        - field: price
+          op: ">"
+          value: 0.55
+        - field: position_size
+          op: ">="
+          value: 4
+    action: sell_all
+
+  - name: exit_profit_price
+    when:
+      all:
+        - field: price
+          op: ">"
+          value: 0.70
+        - field: position_size
+          op: ">"
+          value: 0
+    action: sell_all
+
+  - name: exit_profit_pnl
+    when:
+      all:
+        - field: unrealized_pnl
+          op: ">"
+          value: 5.0
+        - field: position_size
+          op: ">"
+          value: 0
+    action: sell_all
+
+  - name: exit_expiry
+    when:
+      all:
+        - field: time_to_expiry
+          op: "<"
+          value: "2m"
+        - field: position_size
+          op: ">"
+          value: 0
+    action: sell_all
+
+  - name: stop_loss
+    when:
+      all:
+        - field: unrealized_pnl
+          op: "<"
+          value: -10.0
+        - field: position_size
+          op: ">"
+          value: 0
+    action: sell_all
+

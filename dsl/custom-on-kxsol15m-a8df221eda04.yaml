@@ -1,0 +1,90 @@
+version: 1
+platform: kalshi
+strategy: custom
+market:
+  series_ticker: "KXSOL15M"
+risk:
+  max_position: 10
+  price_floor: 0.10
+  price_ceiling: 0.90
+loop:
+  interval: 10
+edge:
+  sol:
+    provider: coinbase
+    symbol: SOL-USD
+    fields:
+      - price
+      - change_5m
+      - ema_12_1m
+      - sma_20_1m
+    refresh: 10s
+rules:
+  - name: momentum_long
+    when:
+      all:
+        - field: edge.sol.change_5m
+          op: ">"
+          value: 0.5
+        - field: edge.sol.ema_12_1m
+          op: ">"
+          value_field: edge.sol.sma_20_1m
+        - field: spread
+          op: "<"
+          value: 0.03
+        - field: time_to_expiry
+          op: ">"
+          value: "5m"
+        - field: price
+          op: "<"
+          value: 0.85
+    action: buy_yes
+    size: 3
+
+  - name: momentum_short
+    when:
+      all:
+        - field: edge.sol.change_5m
+          op: "<"
+          value: -0.5
+        - field: edge.sol.ema_12_1m
+          op: "<"
+          value_field: edge.sol.sma_20_1m
+        - field: spread
+          op: "<"
+          value: 0.03
+        - field: time_to_expiry
+          op: ">"
+          value: "5m"
+        - field: price
+          op: ">"
+          value: 0.15
+    action: buy_no
+    size: 3
+
+  - name: take_profit
+    when:
+      all:
+        - field: unrealized_pnl
+          op: ">"
+          value: 3.0
+    action: sell_all
+
+  - name: momentum_faded
+    when:
+      any:
+        - field: edge.sol.change_5m
+          op: "<"
+          value: -0.5
+        - field: edge.sol.ema_12_1m
+          op: "<"
+          value_field: edge.sol.sma_20_1m
+    action: sell_all
+
+  - name: time_stop
+    when:
+      all:
+        - field: time_to_expiry
+          op: "<"
+          value: "2m"
+    action: sell_all
